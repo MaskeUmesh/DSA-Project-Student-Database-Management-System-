@@ -1,7 +1,6 @@
 students = {}
 
 def add_student():
-    """Adds a new student to the database."""
     student_id = input("Enter Student ID: ")
     if student_id in students:
         print("Error: Student ID already exists.")
@@ -13,7 +12,6 @@ def add_student():
     print(f"Student {name} with ID {student_id} added successfully!")
 
 def view_students():
-    """Displays all students in the database."""
     if not students:
         print("No students in the database.")
         return
@@ -22,7 +20,6 @@ def view_students():
         print(f"ID: {student_id}, Name: {details['name']}, Age: {details['age']}, Grade: {details['grade']}")
 
 def search_student():
-    """Searches for a student by their ID."""
     student_id = input("Enter Student ID to search: ")
     student = students.get(student_id)
     if student:
@@ -32,7 +29,6 @@ def search_student():
         print("Error: Student not found.")
 
 def update_student():
-    """Updates an existing student's information using a sub-menu."""
     student_id = input("Enter Student ID to update: ")
 
     if student_id not in students:
