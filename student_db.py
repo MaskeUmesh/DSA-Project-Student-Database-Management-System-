@@ -66,7 +66,6 @@ def update_student():
             print("Invalid choice. Please try again.")
 
 def delete_student():
-    """Deletes a student from the database."""
     student_id = input("Enter Student ID to delete: ")
     if student_id in students:
         del students[student_id]
